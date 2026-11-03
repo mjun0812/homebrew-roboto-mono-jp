@@ -1,6 +1,6 @@
 cask "font-roboto-mono-jp" do
-  version "7.1.2"
-  sha256 "224153fc28e60312ba50b94da42695c1e7a952f2fe9b3f3ad9f6a9d76f82d226"
+  version "7.2.0"
+  sha256 "564497a2fc4bab90a1378aa6cbe9eb8c594d710ef1d1d63aa2410092ed3cdc88"
 
   url "https://github.com/mjun0812/RobotoMonoJP/releases/download/v#{version}/RobotoMonoJP-Fonts-v#{version}.zip"
   name "Roboto Mono JP"
