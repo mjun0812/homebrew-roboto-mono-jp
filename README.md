@@ -1,44 +1,24 @@
-# mjun0812/homebrew-roboto-mono-jp
+# mjun0812/homebrew-roboto-mono-jp (移転しました)
 
-[RobotoMonoJP](https://github.com/mjun0812/RobotoMonoJP) 合成フォントの Homebrew tap。
+[RobotoMonoJP](https://github.com/mjun0812/RobotoMonoJP) 合成フォントの cask は、共通の tap [mjun0812/homebrew-tap](https://github.com/mjun0812/homebrew-tap) に移りました。このリポジトリに cask はなく、すでに入れた人への案内だけを残しています。
 
-Roboto Mono と日本語フォントを合成し、Nerd Fonts の glyph を追加した TTF (6 family × 4 style = 24 ファイル) を一括インストールします。
-
-## Install
+## 新しく入れる
 
 ```bash
-brew tap mjun0812/roboto-mono-jp
-brew install --cask font-roboto-mono-jp
+brew install --cask mjun0812/tap/font-roboto-mono-jp
 ```
 
-`brew install` の1回で下記の 6 family すべてがインストールされます。
+## この tap から入れた人
 
-| family             | 日本語フォント      |
-| ------------------ | ------------------- |
-| RobotoMonoPlex     | IBM Plex Sans JP    |
-| RobotoMonoBizUd    | BIZ UDGothic        |
-| RobotoMonoLineSeed | LINE Seed JP        |
-| RobotoMonoNoto     | Noto Sans JP        |
-| RobotoMonoZenKaku  | Zen Kaku Gothic New |
-| RobotoMonoGenJyuu  | 源柔ゴシック        |
-
-各 family は `Regular` / `Bold` / `Italic` / `BoldItalic` の TTF を含みます。
-
-## Uninstall
+次の3つのコマンドで、新しい tap に移ります。
 
 ```bash
 brew uninstall --cask font-roboto-mono-jp
 brew untap mjun0812/roboto-mono-jp
+brew install --cask mjun0812/tap/font-roboto-mono-jp
 ```
 
-## Update
-
-新しい version が RobotoMonoJP の release で公開されると、この tap の cask が自動更新されます。ユーザー側は次のコマンドで最新版に更新できます。
-
-```bash
-brew update
-brew upgrade --cask font-roboto-mono-jp
-```
+先に cask を外すのは、古い tap と新しい tap の両方を取り込んだときに、同じ名前の cask が2つになって `font-roboto-mono-jp` の指す先が決まらなくなるのを避けるためです。
 
 ## その他の入手方法
 
